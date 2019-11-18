@@ -1,5 +1,5 @@
-* Goal of the new generation of pgpoolAdmin
+# Goal of the new generation of pgpoolAdmin
 
-* Other issues
-** Name of the new pgpoolAdmin?
-*** pgpoolAdmin2
+# Other issues
+## Name of the new pgpoolAdmin?
+*  pgpoolAdmin2
