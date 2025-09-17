@@ -1,4 +1,4 @@
-Currently pgpool.net is not very stable at this moment. This wiki page is intended to provide minimum information.
+Currently pgpool.net is not very stable. This wiki page is intended to provide minimum information regarding Pgpool-II.
 
 - Mailing lists
   - [Pgpool-II git repository](https://git.postgresql.org/gitweb/?p=pgpool2.git;a=summary">)
